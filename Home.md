@@ -1,0 +1,13 @@
+### Strumenti utilizzati - “cosa abbiamo usato”
+* MSR-H01 Hexapod Kit, che nella relazione verrà rinominato gAitano
+* Cellulare con sistema operativo Android (testato su Android M e Android 4.3)
+* Libreria OpenCV per android (http://opencv.org/platforms/android.html)
+* Libreria usb-serial-for-android  https://github.com/mik3y/usb-serial-for-android)
+
+### Obiettivi
+In questo progetto si avevano molteplici obiettivi, tra cui:
+* gestire il movimento del robot gAitano
+* Far eseguire mosse al robot tramite comandi inviati tramite lettura di un codice QR
+Nell’applicazione sono inoltre presenti le seguenti funzionalità:
+* Marker Detection tramite OpenCV per Android
+* Gioco TicTacToe, utente contro computer, implementato con MiniMax
