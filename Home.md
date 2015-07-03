@@ -6,7 +6,7 @@
 
 ### Obiettivi
 In questo progetto si avevano molteplici obiettivi, tra cui:
-* gestire il movimento del robot gAitano
+* gestire il movimento del robot gAitano ([wiki-Movimento](https://github.com/ulisse91/gAitano/wiki/Movimento-gAitano))
 * Far eseguire mosse al robot tramite comandi inviati tramite lettura di un codice QR
 Nell’applicazione sono inoltre presenti le seguenti funzionalità:
 * Marker Detection tramite OpenCV per Android
