@@ -14,5 +14,7 @@ Nell’applicazione sono inoltre presenti le seguenti funzionalità:
 
 
 ### Riferimenti
-http://www.hexapodrobot.com/Files/HexEngine/pBrain-HexEngine%20PIP%20v1.2.pdf
+* http://www.hexapodrobot.com/Files/HexEngine/pBrain-HexEngine%20PIP%20v1.2.pdf
 Qui si trova la documentazione per la scrittura di pacchetti SIM e PIP
+* Sito Hexapod Ufficiale [MSRL](http://www.hexapodrobot.com/products/robots/Hexapod_MSR-H01.html)
+* Generatore [QRCode Online](http://it.qr-code-generator.com/)
