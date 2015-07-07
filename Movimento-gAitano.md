@@ -41,12 +41,12 @@ La map è una HashMap in cui abbiamo mappato ogni comando (stringa) con la sua e
 Il metodo hexStringToByteArray come da nome converte una stringa esadecimale in un array di byte, abbiamo dovuto riscriverla poichè la funzione builtin di java non funzionava correttamente (non abbiamo capito effettivamente il perchè).
 
 ### Stringhe movimento
-wakeUP
-powerOFF
-Forward
-Backward
-rotateLeft
-rotateRight
-stop
-crabLeft
-crabRight
+* wakeUP
+* powerOFF
+* Forward
+* Backward
+* rotateLeft
+* rotateRight
+* stop
+* crabLeft
+* crabRight
