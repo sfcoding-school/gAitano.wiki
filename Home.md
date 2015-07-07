@@ -11,3 +11,8 @@ In questo progetto si avevano molteplici obiettivi, tra cui:
 Nell’applicazione sono inoltre presenti le seguenti funzionalità:
 * Marker Detection tramite OpenCV per Android
 * Gioco TicTacToe, utente contro computer, implementato con MiniMax
+
+
+### Riferimenti
+http://www.hexapodrobot.com/Files/HexEngine/pBrain-HexEngine%20PIP%20v1.2.pdf
+Qui si trova la documentazione per la scrittura di pacchetti SIM e PIP
